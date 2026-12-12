@@ -6,7 +6,9 @@
     "audio_path": "audio/2026-12-12-protocols-de16000c.m4a",
     "file_size": 4505911,
     "duration_seconds": 678.583084,
-    "published_at": "2026-12-12T21:08:00+08:00"
+    "published_at": "2026-12-12T21:08:00+08:00",
+    "subtitle_srt_path": "subtitles/2026-12-12-protocols-de16000c.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-12-protocols-de16000c.vtt"
   },
   {
     "id": "caigua-books-2026-12-12-china-undercover-scam-compound",
