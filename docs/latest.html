@@ -50,8 +50,10 @@
         <h2>《Protocols》｜菜瓜读书</h2>
         <p>Andrew Huberman 的 688 页人体操作手册：哪些基础建议值得照做，哪些“科学感”只是弱证据和商业推力。</p>
         <audio controls preload="metadata" src="audio/2026-12-12-protocols-de16000c.m4a"
-          ></audio>
+          data-subtitle="subtitles/2026-12-12-protocols-de16000c.vtt"></audio>
         
+        <div class="live-subtitle" hidden aria-live="polite"></div>
+        <p class="subtitle-links">同步字幕：<a href="subtitles/2026-12-12-protocols-de16000c.vtt" download>下载 VTT</a> · <a href="subtitles/2026-12-12-protocols-de16000c.srt" download>下载 SRT</a></p>
       </article>
 </main>
 <script>
@@ -61,7 +63,6 @@
     return Number(match[1]) * 3600 + Number(match[2]) * 60 +
       Number(match[3]) + Number(match[4]) / 1000;
   }
-
   function parseVtt(text) {
     const cues = [];
     for (const block of text.replace(/\r/g, "").split(/\n\n+/)) {
@@ -72,18 +73,14 @@
       const start = parseSubtitleTime(startText);
       const end = parseSubtitleTime(endText);
       const cueText = lines.slice(timingIndex + 1).join("\n").trim();
-      if (start !== null && end !== null && cueText) {
-        cues.push({ start, end, text: cueText });
-      }
+      if (start !== null && end !== null && cueText) cues.push({ start, end, text: cueText });
     }
     return cues;
   }
-
   document.querySelectorAll("audio[data-subtitle]").forEach((audio) => {
     const panel = audio.parentElement.querySelector(".live-subtitle");
     let cues = null;
     let loading = false;
-
     async function loadSubtitles() {
       if (cues || loading) return;
       loading = true;
@@ -97,7 +94,6 @@
         loading = false;
       }
     }
-
     function updateSubtitle() {
       if (!panel || !cues) return;
       const time = audio.currentTime;
@@ -105,7 +101,6 @@
       panel.textContent = cue ? cue.text : "";
       panel.hidden = !cue;
     }
-
     audio.addEventListener("play", async () => {
       await loadSubtitles();
       updateSubtitle();
