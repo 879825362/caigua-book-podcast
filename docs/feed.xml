@@ -1,16 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>菜瓜读书</title>
     <link>https://879825362.github.io/caigua-book-podcast/latest.html</link>
-    <description>每周一本欧美非虚构新书深度拆解。</description>
+    <description>每周一本中外非虚构新书深度拆解。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:35:24 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:21:00 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-book-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-book-podcast/cover.jpg" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Arts" />
+    <item>
+      <title>《我在电诈园区当卧底》｜菜瓜读书</title>
+      <guid isPermaLink="false">caigua-books-2026-12-12-china-undercover-scam-compound</guid>
+      <pubDate>Sat, 12 Dec 2026 23:20:07 +0800</pubDate>
+      <description>被骗、被卖、被逼做狗推，再到成为警方线人：拆解跨境电诈怎样把人变成可反复变现的资产，也拆开这本书叙事的证据边界。</description>
+      <enclosure url="https://879825362.github.io/caigua-book-podcast/audio/2026-12-12-china-undercover-scam-compound-15c84c77.m4a" length="4655972" type="audio/mp4" />
+      <itunes:duration>11:45</itunes:duration>
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-12-china-undercover-scam-compound-15c84c77.vtt" type="text/vtt" language="zh-CN" rel="captions" />
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-12-china-undercover-scam-compound-15c84c77.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
+    </item>
     <item>
       <title>《Protocols》｜菜瓜读书</title>
       <guid isPermaLink="false">caigua-books-2026-12-12-protocols</guid>
