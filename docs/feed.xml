@@ -5,7 +5,7 @@
     <link>https://879825362.github.io/caigua-book-podcast/latest.html</link>
     <description>每周中外非虚构深读，每月三大科学主刊前沿总结。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:35:31 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:35:58 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-book-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-book-podcast/cover.jpg" />
@@ -22,7 +22,7 @@
       <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-14-china-undercover-scam-compound-30min-57e5653f.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
     </item>
     <item>
-      <title>《Protocols》30分钟跟读版｜菜瓜读书</title>
+      <title>《Protocols》｜菜瓜读书</title>
       <guid isPermaLink="false">caigua-books-2026-12-14-protocols-30min</guid>
       <pubDate>Mon, 14 Dec 2026 04:30:00 +0800</pubDate>
       <description>Andrew Huberman 把睡眠、光照、运动、压力、营养、专注和成长放进一套身体说明书。按章节跟读，分清基础行为、弱证据和商业推荐。</description>
@@ -60,16 +60,6 @@
       <itunes:duration>11:45</itunes:duration>
       <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-12-china-undercover-scam-compound-15c84c77.vtt" type="text/vtt" language="zh-CN" rel="captions" />
       <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-12-china-undercover-scam-compound-15c84c77.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
-    </item>
-    <item>
-      <title>《Protocols》｜菜瓜读书</title>
-      <guid isPermaLink="false">caigua-books-2026-12-12-protocols</guid>
-      <pubDate>Sat, 12 Dec 2026 21:08:00 +0800</pubDate>
-      <description>Andrew Huberman 的 688 页人体操作手册：哪些基础建议值得照做，哪些“科学感”只是弱证据和商业推力。</description>
-      <enclosure url="https://879825362.github.io/caigua-book-podcast/audio/2026-12-12-protocols-de16000c.m4a" length="4505911" type="audio/mp4" />
-      <itunes:duration>11:19</itunes:duration>
-      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-12-protocols-de16000c.vtt" type="text/vtt" language="zh-CN" rel="captions" />
-      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-12-protocols-de16000c.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
     </item>
   </channel>
 </rss>
