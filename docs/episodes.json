@@ -20,5 +20,16 @@
     "published_at": "2026-12-12T23:20:07+08:00",
     "subtitle_srt_path": "subtitles/2026-12-12-china-undercover-scam-compound-15c84c77.srt",
     "subtitle_vtt_path": "subtitles/2026-12-12-china-undercover-scam-compound-15c84c77.vtt"
+  },
+  {
+    "id": "caigua-books-2026-12-13-science-2026-11",
+    "title": "2026年11月科学前沿｜菜瓜读书",
+    "description": "从 Nature、Science、Cell 十一月研究中，梳理大脑与免疫、气候与生态、AI 分子设计和活体治疗等九项重要进展。",
+    "audio_path": "audio/2026-12-13-science-2026-11-d7c9719d.m4a",
+    "file_size": 12149475,
+    "duration_seconds": 1710.908,
+    "published_at": "2026-12-13T22:03:00+08:00",
+    "subtitle_srt_path": "subtitles/2026-12-13-science-2026-11-d7c9719d.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-13-science-2026-11-d7c9719d.vtt"
   }
 ]
