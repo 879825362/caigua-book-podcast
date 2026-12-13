@@ -53,5 +53,16 @@
     "published_at": "2026-12-14T04:30:00+08:00",
     "subtitle_srt_path": "subtitles/2026-12-14-protocols-30min-3b646bc7.srt",
     "subtitle_vtt_path": "subtitles/2026-12-14-protocols-30min-3b646bc7.vtt"
+  },
+  {
+    "id": "caigua-books-2026-12-14-china-undercover-scam-compound-30min",
+    "title": "《我在电诈园区当卧底》30分钟跟读版｜菜瓜读书",
+    "description": "从受害者怎样被挑选、话术怎样成型，到园区劳动控制、账户洗钱和跨境治理，按故事链条完整读懂这本书。",
+    "audio_path": "audio/2026-12-14-china-undercover-scam-compound-30min-57e5653f.m4a",
+    "file_size": 12432423,
+    "duration_seconds": 1754.92,
+    "published_at": "2026-12-14T07:24:00+08:00",
+    "subtitle_srt_path": "subtitles/2026-12-14-china-undercover-scam-compound-30min-57e5653f.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-14-china-undercover-scam-compound-30min-57e5653f.vtt"
   }
 ]
