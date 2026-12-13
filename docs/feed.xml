@@ -5,12 +5,22 @@
     <link>https://879825362.github.io/caigua-book-podcast/latest.html</link>
     <description>每周中外非虚构深读，每月三大科学主刊前沿总结。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:48:59 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:48:54 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-book-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-book-podcast/cover.jpg" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Arts" />
+    <item>
+      <title>《Protocols》30分钟跟读版｜菜瓜读书</title>
+      <guid isPermaLink="false">caigua-books-2026-12-14-protocols-30min</guid>
+      <pubDate>Mon, 14 Dec 2026 04:30:00 +0800</pubDate>
+      <description>Andrew Huberman 把睡眠、光照、运动、压力、营养、专注和成长放进一套身体说明书。按章节跟读，分清基础行为、弱证据和商业推荐。</description>
+      <enclosure url="https://879825362.github.io/caigua-book-podcast/audio/2026-12-14-protocols-30min-3b646bc7.m4a" length="13532308" type="audio/mp4" />
+      <itunes:duration>31:53</itunes:duration>
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-14-protocols-30min-3b646bc7.vtt" type="text/vtt" language="zh-CN" rel="captions" />
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-14-protocols-30min-3b646bc7.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
+    </item>
     <item>
       <title>2026年11月科学前沿｜菜瓜读书</title>
       <guid isPermaLink="false">caigua-books-2026-12-14-science-2026-11</guid>
