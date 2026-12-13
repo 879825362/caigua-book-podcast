@@ -1,16 +1,5 @@
 [
   {
-    "id": "caigua-books-2026-12-12-protocols",
-    "title": "《Protocols》｜菜瓜读书",
-    "description": "Andrew Huberman 的 688 页人体操作手册：哪些基础建议值得照做，哪些“科学感”只是弱证据和商业推力。",
-    "audio_path": "audio/2026-12-12-protocols-de16000c.m4a",
-    "file_size": 4505911,
-    "duration_seconds": 678.583084,
-    "published_at": "2026-12-12T21:08:00+08:00",
-    "subtitle_srt_path": "subtitles/2026-12-12-protocols-de16000c.srt",
-    "subtitle_vtt_path": "subtitles/2026-12-12-protocols-de16000c.vtt"
-  },
-  {
     "id": "caigua-books-2026-12-12-china-undercover-scam-compound",
     "title": "《我在电诈园区当卧底》｜菜瓜读书",
     "description": "被骗、被卖、被逼做狗推，再到成为警方线人：拆解跨境电诈怎样把人变成可反复变现的资产，也拆开这本书叙事的证据边界。",
@@ -45,7 +34,7 @@
   },
   {
     "id": "caigua-books-2026-12-14-protocols-30min",
-    "title": "《Protocols》30分钟跟读版｜菜瓜读书",
+    "title": "《Protocols》｜菜瓜读书",
     "description": "Andrew Huberman 把睡眠、光照、运动、压力、营养、专注和成长放进一套身体说明书。按章节跟读，分清基础行为、弱证据和商业推荐。",
     "audio_path": "audio/2026-12-14-protocols-30min-3b646bc7.m4a",
     "file_size": 13532308,
