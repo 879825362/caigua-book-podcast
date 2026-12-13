@@ -5,7 +5,7 @@
     <link>https://879825362.github.io/caigua-book-podcast/latest.html</link>
     <description>每周中外非虚构深读，每月三大科学主刊前沿总结。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:40:24 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:46:50 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-book-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-book-podcast/cover.jpg" />
@@ -40,16 +40,6 @@
       <itunes:duration>29:56</itunes:duration>
       <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-14-science-2026-11-0b6f67cd.vtt" type="text/vtt" language="zh-CN" rel="captions" />
       <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-14-science-2026-11-0b6f67cd.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
-    </item>
-    <item>
-      <title>2026年11月科学前沿｜菜瓜读书</title>
-      <guid isPermaLink="false">caigua-books-2026-12-13-science-2026-11</guid>
-      <pubDate>Sun, 13 Dec 2026 22:20:00 +0800</pubDate>
-      <description>从 Nature、Science、Cell 十一月研究中，梳理大脑与免疫、气候与生态、AI 分子设计和活体治疗等九项重要进展。</description>
-      <enclosure url="https://879825362.github.io/caigua-book-podcast/audio/2026-12-13-science-2026-11-62c7b1a0.m4a" length="12160625" type="audio/mp4" />
-      <itunes:duration>28:32</itunes:duration>
-      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-13-science-2026-11-62c7b1a0.vtt" type="text/vtt" language="zh-CN" rel="captions" />
-      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-13-science-2026-11-62c7b1a0.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
     </item>
   </channel>
 </rss>
