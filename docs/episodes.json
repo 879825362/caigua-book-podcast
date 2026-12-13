@@ -31,5 +31,16 @@
     "published_at": "2026-12-13T22:20:00+08:00",
     "subtitle_srt_path": "subtitles/2026-12-13-science-2026-11-62c7b1a0.srt",
     "subtitle_vtt_path": "subtitles/2026-12-13-science-2026-11-62c7b1a0.vtt"
+  },
+  {
+    "id": "caigua-books-2026-12-14-science-2026-11",
+    "title": "2026年11月科学前沿｜菜瓜读书",
+    "description": "重制版：从设计分子、身体分类、大脑与免疫，到气候与生态，用九个完整故事理解九项研究。",
+    "audio_path": "audio/2026-12-14-science-2026-11-0b6f67cd.m4a",
+    "file_size": 12701046,
+    "duration_seconds": 1795.85,
+    "published_at": "2026-12-14T01:31:00+08:00",
+    "subtitle_srt_path": "subtitles/2026-12-14-science-2026-11-0b6f67cd.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-14-science-2026-11-0b6f67cd.vtt"
   }
 ]
