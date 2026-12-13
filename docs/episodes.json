@@ -42,5 +42,16 @@
     "published_at": "2026-12-14T01:31:00+08:00",
     "subtitle_srt_path": "subtitles/2026-12-14-science-2026-11-0b6f67cd.srt",
     "subtitle_vtt_path": "subtitles/2026-12-14-science-2026-11-0b6f67cd.vtt"
+  },
+  {
+    "id": "caigua-books-2026-12-14-protocols-30min",
+    "title": "《Protocols》30分钟跟读版｜菜瓜读书",
+    "description": "Andrew Huberman 把睡眠、光照、运动、压力、营养、专注和成长放进一套身体说明书。按章节跟读，分清基础行为、弱证据和商业推荐。",
+    "audio_path": "audio/2026-12-14-protocols-30min-3b646bc7.m4a",
+    "file_size": 13532308,
+    "duration_seconds": 1912.75,
+    "published_at": "2026-12-14T04:30:00+08:00",
+    "subtitle_srt_path": "subtitles/2026-12-14-protocols-30min-3b646bc7.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-14-protocols-30min-3b646bc7.vtt"
   }
 ]
