@@ -1,5 +1,20 @@
 [
   {
+    "slug": "plato-republic",
+    "title": "Republic (Πολιτεία)",
+    "title_zh": "《理想国》",
+    "author": "柏拉图（Plato）",
+    "description_zh": "柏拉图借苏格拉底与格劳孔、色拉叙马霍斯等人的辩论，追问正义究竟是强者的口号、社会契约，还是灵魂自身的健康与秩序。全书以隐身戒指开启挑战，把城邦当作放大的灵魂，依次讨论护卫者教育、哲学家统治、洞穴中的知识、从荣誉政制到僭主的堕落以及欲望如何夺取理性。它也因审查、高贵的谎言、优生和等级安排受到强烈批评，至今仍是理解政治、教育和自我治理的一本硬书。",
+    "cover_url": "https://879825362.github.io/caigua-book-podcast/books/covers/plato-republic.jpg",
+    "detail_url": "https://879825362.github.io/caigua-book-podcast/books/plato-republic.json",
+    "episode_url": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-14-plato-republic-classic-30min-065bd420/2026-12-14-plato-republic-classic-30min-065bd420.m4a",
+    "audio_storage": "github_release",
+    "release_tag": "episode-2026-12-14-plato-republic-classic-30min-065bd420",
+    "release_asset": "2026-12-14-plato-republic-classic-30min-065bd420.m4a",
+    "episode_slug": "plato-republic-classic-30min",
+    "published_at": "2026-12-14T23:17:12.632903+08:00"
+  },
+  {
     "slug": "china-undercover-scam-compound",
     "title": "我在电诈园区当卧底",
     "title_zh": "《我在电诈园区当卧底》",
