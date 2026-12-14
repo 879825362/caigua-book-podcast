@@ -46,5 +46,21 @@
     "published_at": "2026-12-14T17:45:55.621921+08:00",
     "subtitle_srt_path": "subtitles/2026-12-14-china-undercover-scam-compound-30min-f74d4274.srt",
     "subtitle_vtt_path": "subtitles/2026-12-14-china-undercover-scam-compound-30min-f74d4274.vtt"
+  },
+  {
+    "id": "caigua-books-2026-12-14-plato-republic-classic-30min",
+    "title": "《理想国》｜菜瓜读书",
+    "description": "从隐身戒指、城邦与灵魂、教育、哲学王和洞穴寓言，重新读懂柏拉图对正义、欲望与选择的追问。",
+    "audio_path": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-14-plato-republic-classic-30min-065bd420/2026-12-14-plato-republic-classic-30min-065bd420.m4a",
+    "audio_url": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-14-plato-republic-classic-30min-065bd420/2026-12-14-plato-republic-classic-30min-065bd420.m4a",
+    "audio_storage": "github_release",
+    "release_tag": "episode-2026-12-14-plato-republic-classic-30min-065bd420",
+    "release_asset": "2026-12-14-plato-republic-classic-30min-065bd420.m4a",
+    "release_id": 481846952,
+    "file_size": 7708380,
+    "duration_seconds": 1851.804308,
+    "published_at": "2026-12-14T23:17:12.632903+08:00",
+    "subtitle_srt_path": "subtitles/2026-12-14-plato-republic-classic-30min-065bd420.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-14-plato-republic-classic-30min-065bd420.vtt"
   }
 ]
