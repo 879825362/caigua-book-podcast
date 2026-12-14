@@ -7,9 +7,12 @@
     "description_zh": "斯坦福神经科学家 Andrew Huberman 把睡眠、运动、压力、营养、光照、专注与学习放进一套身体操作框架。书中先解释神经调节、昼夜节律、恢复和学习的机制，再把机制拆成普通人可以重复执行的 protocol。它适合建立身体系统地图，读者应先做低成本的基础行为，再判断具体技巧；补剂、设备和精确剂量仍要单独核对证据、禁忌与商业关系。",
     "cover_url": "https://879825362.github.io/caigua-book-podcast/books/covers/protocols.jpg",
     "detail_url": "https://879825362.github.io/caigua-book-podcast/books/protocols.json",
-    "episode_url": "https://879825362.github.io/caigua-book-podcast/audio/2026-12-14-protocols-30min-bc217529.m4a",
+    "episode_url": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-14-caigua-books-2026-12-14-protocols-30min-bc217529/2026-12-14-caigua-books-2026-12-14-protocols-30min-bc217529.m4a",
     "episode_slug": "protocols-30min",
-    "published_at": "2026-12-14T11:13:00+08:00"
+    "published_at": "2026-12-14T11:13:00+08:00",
+    "audio_storage": "github_release",
+    "release_tag": "episode-2026-12-14-caigua-books-2026-12-14-protocols-30min-bc217529",
+    "release_asset": "2026-12-14-caigua-books-2026-12-14-protocols-30min-bc217529.m4a"
   },
   {
     "slug": "china-undercover-scam-compound",
@@ -19,8 +22,11 @@
     "description_zh": "二十五岁的李希言在东南亚旅行时被以一点六万美元卖入柬埔寨西港电诈园区。接下来约一百天，他被迫学习筛选目标、伪造身份和长期聊天，同时寻找机会记录证据、联系外界。本书根据多名脱困者和受害者访谈，还原杀猪盘、园区劳动控制、账户洗钱与跨境治理的完整链条，也保留了口述重构带来的证据边界。",
     "cover_url": "https://879825362.github.io/caigua-book-podcast/books/covers/china-undercover-scam-compound.jpg",
     "detail_url": "https://879825362.github.io/caigua-book-podcast/books/china-undercover-scam-compound.json",
-    "episode_url": "https://879825362.github.io/caigua-book-podcast/audio/2026-12-14-china-undercover-scam-compound-30min-57e5653f.m4a",
+    "episode_url": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-14-caigua-books-2026-12-14-china-undercover-scam-compound-30min-57e5653f/2026-12-14-caigua-books-2026-12-14-china-undercover-scam-compound-30min-57e5653f.m4a",
     "episode_slug": "china-undercover-scam-compound-30min",
-    "published_at": "2026-12-14T07:24:00+08:00"
+    "published_at": "2026-12-14T07:24:00+08:00",
+    "audio_storage": "github_release",
+    "release_tag": "episode-2026-12-14-caigua-books-2026-12-14-china-undercover-scam-compound-30min-57e5653f",
+    "release_asset": "2026-12-14-caigua-books-2026-12-14-china-undercover-scam-compound-30min-57e5653f.m4a"
   }
 ]
