@@ -5,12 +5,22 @@
     <link>https://879825362.github.io/caigua-book-podcast/latest.html</link>
     <description>每周中外非虚构深读，每月三大科学主刊前沿总结。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:46:29 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:17:57 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-book-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-book-podcast/cover.jpg" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Arts" />
+    <item>
+      <title>《理想国》｜菜瓜读书</title>
+      <guid isPermaLink="false">caigua-books-2026-12-14-plato-republic-classic-30min</guid>
+      <pubDate>Mon, 14 Dec 2026 23:17:12 +0800</pubDate>
+      <description>从隐身戒指、城邦与灵魂、教育、哲学王和洞穴寓言，重新读懂柏拉图对正义、欲望与选择的追问。</description>
+      <enclosure url="https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-14-plato-republic-classic-30min-065bd420/2026-12-14-plato-republic-classic-30min-065bd420.m4a" length="7708380" type="audio/mp4" />
+      <itunes:duration>30:52</itunes:duration>
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-14-plato-republic-classic-30min-065bd420.vtt" type="text/vtt" language="zh-CN" rel="captions" />
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-14-plato-republic-classic-30min-065bd420.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
+    </item>
     <item>
       <title>《我在电诈园区当卧底》｜菜瓜读书</title>
       <guid isPermaLink="false">caigua-books-2026-12-14-china-undercover-scam-compound-30min</guid>
