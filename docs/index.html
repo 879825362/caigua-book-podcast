@@ -37,6 +37,16 @@
   
       <article>
         <time>2026-12-14</time>
+        <h2>《理想国》｜菜瓜读书</h2>
+        <p>从隐身戒指、城邦与灵魂、教育、哲学王和洞穴寓言，重新读懂柏拉图对正义、欲望与选择的追问。</p>
+        <audio controls preload="metadata" src="https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-14-plato-republic-classic-30min-065bd420/2026-12-14-plato-republic-classic-30min-065bd420.m4a"
+          data-subtitle="subtitles/2026-12-14-plato-republic-classic-30min-065bd420.vtt"></audio>
+        
+        <div class="live-subtitle" hidden aria-live="polite"></div>
+        <p class="subtitle-links">同步字幕：<a href="subtitles/2026-12-14-plato-republic-classic-30min-065bd420.vtt" download>下载 VTT</a> · <a href="subtitles/2026-12-14-plato-republic-classic-30min-065bd420.srt" download>下载 SRT</a></p>
+      </article>
+      <article>
+        <time>2026-12-14</time>
         <h2>《我在电诈园区当卧底》｜菜瓜读书</h2>
         <p>从受害者怎样被挑选、话术怎样成型，到园区劳动控制、账户洗钱和跨境治理，按故事链条完整读懂这本书。</p>
         <audio controls preload="metadata" src="https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-14-china-undercover-scam-compound-30min-f74d4274/2026-12-14-china-undercover-scam-compound-30min-f74d4274.m4a"
@@ -73,7 +83,6 @@
     return Number(match[1]) * 3600 + Number(match[2]) * 60 +
       Number(match[3]) + Number(match[4]) / 1000;
   }
-
   function parseVtt(text) {
     const cues = [];
     for (const block of text.replace(/\r/g, "").split(/\n\n+/)) {
@@ -84,18 +93,14 @@
       const start = parseSubtitleTime(startText);
       const end = parseSubtitleTime(endText);
       const cueText = lines.slice(timingIndex + 1).join("\n").trim();
-      if (start !== null && end !== null && cueText) {
-        cues.push({ start, end, text: cueText });
-      }
+      if (start !== null && end !== null && cueText) cues.push({ start, end, text: cueText });
     }
     return cues;
   }
-
   document.querySelectorAll("audio[data-subtitle]").forEach((audio) => {
     const panel = audio.parentElement.querySelector(".live-subtitle");
     let cues = null;
     let loading = false;
-
     async function loadSubtitles() {
       if (cues || loading) return;
       loading = true;
@@ -109,7 +114,6 @@
         loading = false;
       }
     }
-
     function updateSubtitle() {
       if (!panel || !cues) return;
       const time = audio.currentTime;
@@ -117,7 +121,6 @@
       panel.textContent = cue ? cue.text : "";
       panel.hidden = !cue;
     }
-
     audio.addEventListener("play", async () => {
       await loadSubtitles();
       updateSubtitle();
