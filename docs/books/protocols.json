@@ -13,10 +13,13 @@
   "cover_source_url": "https://m.media-amazon.com/images/I/61-XSfSVAEL._SL1500_.jpg",
   "cover_attribution": "Cover archived from the Amazon Books listing for ISBN 9781668032145.",
   "episode_slug": "protocols-30min",
-  "episode_url": "https://879825362.github.io/caigua-book-podcast/audio/2026-12-14-protocols-30min-bc217529.m4a",
+  "episode_url": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-14-caigua-books-2026-12-14-protocols-30min-bc217529/2026-12-14-caigua-books-2026-12-14-protocols-30min-bc217529.m4a",
   "episode_published_at": "2026-12-14T11:13:00+08:00",
   "schema_version": "1.0",
   "cover_url": "https://879825362.github.io/caigua-book-podcast/books/covers/protocols.jpg",
   "detail_url": "https://879825362.github.io/caigua-book-podcast/books/protocols.json",
-  "updated_at": "2026-12-14T11:31:24.872258+08:00"
+  "updated_at": "2026-12-14T11:31:24.872258+08:00",
+  "audio_storage": "github_release",
+  "release_tag": "episode-2026-12-14-caigua-books-2026-12-14-protocols-30min-bc217529",
+  "release_asset": "2026-12-14-caigua-books-2026-12-14-protocols-30min-bc217529.m4a"
 }
