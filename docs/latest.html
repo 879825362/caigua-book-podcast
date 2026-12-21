@@ -36,6 +36,16 @@
   <header><h1>菜瓜读书</h1><p>中外非虚构深读与科学月报 · <a href="feed.xml">RSS 订阅</a></p></header>
   
       <article>
+        <time>2026-12-21</time>
+        <h2>《毛选01-中国社会各阶级的分析》</h2>
+        <p>虚构师范生沈怀安走进1926年的乡间：从一张学生名册、一笔租谷和一盏夜校油灯，读懂毛泽东为何先问谁是朋友、谁是敌人。</p>
+        <audio controls preload="metadata" src="https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-21-walk-history-class-analysis-7d3cbf10/2026-12-21-walk-history-class-analysis-7d3cbf10.m4a"
+          data-subtitle="subtitles/2026-12-21-walk-history-class-analysis-7d3cbf10.vtt"></audio>
+        
+        <div class="live-subtitle" hidden aria-live="polite"></div>
+        <p class="subtitle-links">同步字幕：<a href="subtitles/2026-12-21-walk-history-class-analysis-7d3cbf10.vtt" download>下载 VTT</a> · <a href="subtitles/2026-12-21-walk-history-class-analysis-7d3cbf10.srt" download>下载 SRT</a></p>
+      </article>
+      <article>
         <time>2026-12-14</time>
         <h2>《理想国》｜菜瓜读书</h2>
         <p>从隐身戒指、城邦与灵魂、教育、哲学王和洞穴寓言，重新读懂柏拉图对正义、欲望与选择的追问。</p>
@@ -83,6 +93,7 @@
     return Number(match[1]) * 3600 + Number(match[2]) * 60 +
       Number(match[3]) + Number(match[4]) / 1000;
   }
+
   function parseVtt(text) {
     const cues = [];
     for (const block of text.replace(/\r/g, "").split(/\n\n+/)) {
@@ -93,14 +104,18 @@
       const start = parseSubtitleTime(startText);
       const end = parseSubtitleTime(endText);
       const cueText = lines.slice(timingIndex + 1).join("\n").trim();
-      if (start !== null && end !== null && cueText) cues.push({ start, end, text: cueText });
+      if (start !== null && end !== null && cueText) {
+        cues.push({ start, end, text: cueText });
+      }
     }
     return cues;
   }
+
   document.querySelectorAll("audio[data-subtitle]").forEach((audio) => {
     const panel = audio.parentElement.querySelector(".live-subtitle");
     let cues = null;
     let loading = false;
+
     async function loadSubtitles() {
       if (cues || loading) return;
       loading = true;
@@ -114,6 +129,7 @@
         loading = false;
       }
     }
+
     function updateSubtitle() {
       if (!panel || !cues) return;
       const time = audio.currentTime;
@@ -121,6 +137,7 @@
       panel.textContent = cue ? cue.text : "";
       panel.hidden = !cue;
     }
+
     audio.addEventListener("play", async () => {
       await loadSubtitles();
       updateSubtitle();
