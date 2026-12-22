@@ -5,12 +5,22 @@
     <link>https://879825362.github.io/caigua-book-podcast/latest.html</link>
     <description>每周中外非虚构深读，每月三大科学主刊前沿总结。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:37:08 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:46:17 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-book-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-book-podcast/cover.jpg" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Arts" />
+    <item>
+      <title>《农民自杀研究》｜菜瓜读书</title>
+      <guid isPermaLink="false">caigua-books-2026-12-23-china-peasant-suicide</guid>
+      <pubDate>Wed, 23 Dec 2026 01:45:57 +0800</pubDate>
+      <description>一本用四百多天驻村调查写成的社会学专著：从南方宗族村到中部分散型农村，拆开青年妇女、中年人与失能老人自杀背后的结构、行动和制度缺口。</description>
+      <enclosure url="https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-23-china-peasant-suicide-1f297f9f/2026-12-23-china-peasant-suicide-1f297f9f.m4a" length="13486408" type="audio/mp4" />
+      <itunes:duration>31:48</itunes:duration>
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-23-china-peasant-suicide-1f297f9f.vtt" type="text/vtt" language="zh-CN" rel="captions" />
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-23-china-peasant-suicide-1f297f9f.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
+    </item>
     <item>
       <title>《中国社会各阶级的分析》</title>
       <guid isPermaLink="false">caigua-books-2026-12-21-walk-history-class-analysis</guid>
