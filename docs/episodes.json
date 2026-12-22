@@ -79,5 +79,21 @@
     "column": "走进历史",
     "subtitle_srt_path": "subtitles/2026-12-21-walk-history-class-analysis-a0274eb6.srt",
     "subtitle_vtt_path": "subtitles/2026-12-21-walk-history-class-analysis-a0274eb6.vtt"
+  },
+  {
+    "id": "caigua-books-2026-12-23-china-peasant-suicide",
+    "title": "《农民自杀研究》｜菜瓜读书",
+    "description": "一本用四百多天驻村调查写成的社会学专著：从南方宗族村到中部分散型农村，拆开青年妇女、中年人与失能老人自杀背后的结构、行动和制度缺口。",
+    "audio_path": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-23-china-peasant-suicide-1f297f9f/2026-12-23-china-peasant-suicide-1f297f9f.m4a",
+    "audio_url": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-23-china-peasant-suicide-1f297f9f/2026-12-23-china-peasant-suicide-1f297f9f.m4a",
+    "audio_storage": "github_release",
+    "release_tag": "episode-2026-12-23-china-peasant-suicide-1f297f9f",
+    "release_asset": "2026-12-23-china-peasant-suicide-1f297f9f.m4a",
+    "release_id": 493274051,
+    "file_size": 13486408,
+    "duration_seconds": 1908.0,
+    "published_at": "2026-12-23T01:45:57+08:00",
+    "subtitle_srt_path": "subtitles/2026-12-23-china-peasant-suicide-1f297f9f.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-23-china-peasant-suicide-1f297f9f.vtt"
   }
 ]
