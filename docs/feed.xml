@@ -5,7 +5,7 @@
     <link>https://879825362.github.io/caigua-book-podcast/latest.html</link>
     <description>每周中外非虚构深读，每月三大科学主刊前沿总结。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:19:52 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:36:39 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-book-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-book-podcast/cover.jpg" />
@@ -36,10 +36,10 @@
       <guid isPermaLink="false">caigua-books-2026-12-14-china-undercover-scam-compound-30min</guid>
       <pubDate>Mon, 14 Dec 2026 17:45:55 +0800</pubDate>
       <description>从受害者怎样被挑选、话术怎样成型，到园区劳动控制、账户洗钱和跨境治理，按故事链条完整读懂这本书。</description>
-      <enclosure url="https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-14-china-undercover-scam-compound-30min-f74d4274/2026-12-14-china-undercover-scam-compound-30min-f74d4274.m4a" length="7837757" type="audio/mp4" />
-      <itunes:duration>31:23</itunes:duration>
-      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-14-china-undercover-scam-compound-30min-f74d4274.vtt" type="text/vtt" language="zh-CN" rel="captions" />
-      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-14-china-undercover-scam-compound-30min-f74d4274.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
+      <enclosure url="https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-14-china-undercover-scam-compound-30min-fe17ff0f/2026-12-14-china-undercover-scam-compound-30min-fe17ff0f.m4a" length="12432414" type="audio/mp4" />
+      <itunes:duration>29:15</itunes:duration>
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-14-china-undercover-scam-compound-30min-fe17ff0f.vtt" type="text/vtt" language="zh-CN" rel="captions" />
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-14-china-undercover-scam-compound-30min-fe17ff0f.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
     </item>
     <item>
       <title>《Protocols》｜菜瓜读书</title>
