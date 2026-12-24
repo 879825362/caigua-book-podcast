@@ -95,5 +95,21 @@
     "published_at": "2026-12-23T09:06:04+08:00",
     "subtitle_srt_path": "subtitles/2026-12-23-china-peasant-suicide-9962692d.srt",
     "subtitle_vtt_path": "subtitles/2026-12-23-china-peasant-suicide-9962692d.vtt"
+  },
+  {
+    "id": "caigua-books-2026-12-24-london-falling-30min",
+    "title": "《London Falling》｜菜瓜读书",
+    "description": "从一名十九岁少年的死亡，追进假俄罗斯寡头身份、伦敦地下帮派、离岸资金与豪宅市场，追问城市为何总让门面跑在核验前面。",
+    "audio_path": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-24-london-falling-30min-376d9a8b/2026-12-24-london-falling-30min-376d9a8b.m4a",
+    "audio_url": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-24-london-falling-30min-376d9a8b/2026-12-24-london-falling-30min-376d9a8b.m4a",
+    "audio_storage": "github_release",
+    "release_tag": "episode-2026-12-24-london-falling-30min-376d9a8b",
+    "release_asset": "2026-12-24-london-falling-30min-376d9a8b.m4a",
+    "release_id": 495758280,
+    "file_size": 13661478,
+    "duration_seconds": 1870.92,
+    "published_at": "2026-12-24T15:15:58.203993+08:00",
+    "subtitle_srt_path": "subtitles/2026-12-24-london-falling-30min-376d9a8b.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-24-london-falling-30min-376d9a8b.vtt"
   }
 ]
