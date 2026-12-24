@@ -36,6 +36,16 @@
   <header><h1>菜瓜读书</h1><p>中外非虚构深读与科学月报 · <a href="feed.xml">RSS 订阅</a></p></header>
   
       <article>
+        <time>2026-12-24</time>
+        <h2>《London Falling》｜菜瓜读书</h2>
+        <p>从一名十九岁少年的死亡，追进假俄罗斯寡头身份、伦敦地下帮派、离岸资金与豪宅市场，追问城市为何总让门面跑在核验前面。</p>
+        <audio controls preload="metadata" src="https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-24-london-falling-30min-376d9a8b/2026-12-24-london-falling-30min-376d9a8b.m4a"
+          data-subtitle="subtitles/2026-12-24-london-falling-30min-376d9a8b.vtt"></audio>
+        
+        <div class="live-subtitle" hidden aria-live="polite"></div>
+        <p class="subtitle-links">同步字幕：<a href="subtitles/2026-12-24-london-falling-30min-376d9a8b.vtt" download>下载 VTT</a> · <a href="subtitles/2026-12-24-london-falling-30min-376d9a8b.srt" download>下载 SRT</a></p>
+      </article>
+      <article>
         <time>2026-12-23</time>
         <h2>《农民自杀研究》｜菜瓜读书</h2>
         <p>一本用四百多天驻村调查写成的社会学专著：从南方宗族村到中部分散型农村，拆开青年妇女、中年人与失能老人自杀背后的结构、行动和制度缺口。</p>
@@ -103,7 +113,6 @@
     return Number(match[1]) * 3600 + Number(match[2]) * 60 +
       Number(match[3]) + Number(match[4]) / 1000;
   }
-
   function parseVtt(text) {
     const cues = [];
     for (const block of text.replace(/\r/g, "").split(/\n\n+/)) {
@@ -114,18 +123,14 @@
       const start = parseSubtitleTime(startText);
       const end = parseSubtitleTime(endText);
       const cueText = lines.slice(timingIndex + 1).join("\n").trim();
-      if (start !== null && end !== null && cueText) {
-        cues.push({ start, end, text: cueText });
-      }
+      if (start !== null && end !== null && cueText) cues.push({ start, end, text: cueText });
     }
     return cues;
   }
-
   document.querySelectorAll("audio[data-subtitle]").forEach((audio) => {
     const panel = audio.parentElement.querySelector(".live-subtitle");
     let cues = null;
     let loading = false;
-
     async function loadSubtitles() {
       if (cues || loading) return;
       loading = true;
@@ -139,7 +144,6 @@
         loading = false;
       }
     }
-
     function updateSubtitle() {
       if (!panel || !cues) return;
       const time = audio.currentTime;
@@ -147,7 +151,6 @@
       panel.textContent = cue ? cue.text : "";
       panel.hidden = !cue;
     }
-
     audio.addEventListener("play", async () => {
       await loadSubtitles();
       updateSubtitle();
