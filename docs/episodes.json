@@ -13,7 +13,8 @@
     "audio_storage": "github_release",
     "release_tag": "episode-2026-12-14-caigua-books-2026-12-14-science-2026-11-0b6f67cd",
     "release_asset": "2026-12-14-caigua-books-2026-12-14-science-2026-11-0b6f67cd.m4a",
-    "release_id": 481334485
+    "release_id": 481334485,
+    "cover_url": "https://879825362.github.io/caigua-book-podcast/cover.jpg"
   },
   {
     "id": "caigua-books-2026-12-14-protocols-30min",
@@ -29,7 +30,8 @@
     "audio_storage": "github_release",
     "release_tag": "episode-2026-12-14-caigua-books-2026-12-14-protocols-30min-bc217529",
     "release_asset": "2026-12-14-caigua-books-2026-12-14-protocols-30min-bc217529.m4a",
-    "release_id": 481335010
+    "release_id": 481335010,
+    "cover_url": "https://879825362.github.io/caigua-book-podcast/cover.jpg"
   },
   {
     "id": "caigua-books-2026-12-14-china-undercover-scam-compound-30min",
@@ -45,7 +47,8 @@
     "duration_seconds": 1754.924218,
     "published_at": "2026-12-14T17:45:55.621921+08:00",
     "subtitle_srt_path": "subtitles/2026-12-14-china-undercover-scam-compound-30min-fe17ff0f.srt",
-    "subtitle_vtt_path": "subtitles/2026-12-14-china-undercover-scam-compound-30min-fe17ff0f.vtt"
+    "subtitle_vtt_path": "subtitles/2026-12-14-china-undercover-scam-compound-30min-fe17ff0f.vtt",
+    "cover_url": "https://879825362.github.io/caigua-book-podcast/cover.jpg"
   },
   {
     "id": "caigua-books-2026-12-14-plato-republic-classic-30min",
@@ -61,7 +64,8 @@
     "duration_seconds": 1851.804308,
     "published_at": "2026-12-14T23:17:12.632903+08:00",
     "subtitle_srt_path": "subtitles/2026-12-14-plato-republic-classic-30min-065bd420.srt",
-    "subtitle_vtt_path": "subtitles/2026-12-14-plato-republic-classic-30min-065bd420.vtt"
+    "subtitle_vtt_path": "subtitles/2026-12-14-plato-republic-classic-30min-065bd420.vtt",
+    "cover_url": "https://879825362.github.io/caigua-book-podcast/cover.jpg"
   },
   {
     "id": "caigua-books-2026-12-21-walk-history-class-analysis",
@@ -78,7 +82,8 @@
     "published_at": "2026-12-21T12:17:16.933254+08:00",
     "column": "走进历史",
     "subtitle_srt_path": "subtitles/2026-12-21-walk-history-class-analysis-a0274eb6.srt",
-    "subtitle_vtt_path": "subtitles/2026-12-21-walk-history-class-analysis-a0274eb6.vtt"
+    "subtitle_vtt_path": "subtitles/2026-12-21-walk-history-class-analysis-a0274eb6.vtt",
+    "cover_url": "https://879825362.github.io/caigua-book-podcast/cover.jpg"
   },
   {
     "id": "caigua-books-2026-12-23-china-peasant-suicide",
@@ -94,7 +99,8 @@
     "duration_seconds": 1879.468027,
     "published_at": "2026-12-23T09:06:04+08:00",
     "subtitle_srt_path": "subtitles/2026-12-23-china-peasant-suicide-9962692d.srt",
-    "subtitle_vtt_path": "subtitles/2026-12-23-china-peasant-suicide-9962692d.vtt"
+    "subtitle_vtt_path": "subtitles/2026-12-23-china-peasant-suicide-9962692d.vtt",
+    "cover_url": "https://879825362.github.io/caigua-book-podcast/cover.jpg"
   },
   {
     "id": "caigua-books-2026-12-24-london-falling-30min",
@@ -110,7 +116,8 @@
     "duration_seconds": 1870.92,
     "published_at": "2026-12-24T15:17:40.285872+08:00",
     "subtitle_srt_path": "subtitles/2026-12-24-london-falling-30min-0c6bb4fb.srt",
-    "subtitle_vtt_path": "subtitles/2026-12-24-london-falling-30min-0c6bb4fb.vtt"
+    "subtitle_vtt_path": "subtitles/2026-12-24-london-falling-30min-0c6bb4fb.vtt",
+    "cover_url": "https://879825362.github.io/caigua-book-podcast/cover.jpg"
   },
   {
     "id": "caigua-books-2026-12-28-walk-history-hunan-peasant-report",
@@ -125,6 +132,7 @@
     "file_size": 13730110,
     "duration_seconds": 1889.034422,
     "published_at": "2026-12-28T12:46:39.687962+08:00",
+    "cover_url": "https://879825362.github.io/caigua-book-podcast/cover.jpg",
     "column": "走进历史",
     "subtitle_srt_path": "subtitles/2026-12-28-walk-history-hunan-peasant-report-b68b1003.srt",
     "subtitle_vtt_path": "subtitles/2026-12-28-walk-history-hunan-peasant-report-b68b1003.vtt"
