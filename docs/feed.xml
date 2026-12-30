@@ -5,12 +5,23 @@
     <link>https://879825362.github.io/caigua-book-podcast/latest.html</link>
     <description>每周中外非虚构深读，每月三大科学主刊前沿总结。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:22:19 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:11:30 +0800</lastBuildDate>
     <atom:link href="https://879825362.github.io/caigua-book-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>菜瓜</itunes:author>
     <itunes:image href="https://879825362.github.io/caigua-book-podcast/cover.jpg" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Arts" />
+    <item>
+      <title>《Blockers》｜菜瓜读书</title>
+      <guid isPermaLink="false">caigua-books-2026-12-30-blockers-rebels-deep-state-30min</guid>
+      <pubDate>Wed, 30 Dec 2026 14:11:09 +0800</pubDate>
+      <description>从六名联邦公务员的遭遇，追问当专业判断被叫作阻碍，政府的税收、数据、科学、消防与公共责任会失去什么。</description>
+      <enclosure url="https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-30-blockers-rebels-deep-state-30min-9319c49a/2026-12-30-blockers-rebels-deep-state-30min-9319c49a.m4a" length="13533230" type="audio/mp4" />
+      <itunes:duration>30:52</itunes:duration>
+      <itunes:image href="https://879825362.github.io/caigua-book-podcast/cover.jpg" />
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-30-blockers-rebels-deep-state-30min-9319c49a.vtt" type="text/vtt" language="zh-CN" rel="captions" />
+      <podcast:transcript url="https://879825362.github.io/caigua-book-podcast/subtitles/2026-12-30-blockers-rebels-deep-state-30min-9319c49a.srt" type="application/x-subrip" language="zh-CN" rel="captions" />
+    </item>
     <item>
       <title>《湖南农民运动考察报告》</title>
       <guid isPermaLink="false">caigua-books-2026-12-28-walk-history-hunan-peasant-report</guid>
