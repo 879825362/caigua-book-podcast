@@ -136,5 +136,22 @@
     "column": "走进历史",
     "subtitle_srt_path": "subtitles/2026-12-28-walk-history-hunan-peasant-report-b68b1003.srt",
     "subtitle_vtt_path": "subtitles/2026-12-28-walk-history-hunan-peasant-report-b68b1003.vtt"
+  },
+  {
+    "id": "caigua-books-2026-12-30-blockers-rebels-deep-state-30min",
+    "title": "《Blockers》｜菜瓜读书",
+    "description": "从六名联邦公务员的遭遇，追问当专业判断被叫作阻碍，政府的税收、数据、科学、消防与公共责任会失去什么。",
+    "audio_path": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-30-blockers-rebels-deep-state-30min-9319c49a/2026-12-30-blockers-rebels-deep-state-30min-9319c49a.m4a",
+    "audio_url": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-30-blockers-rebels-deep-state-30min-9319c49a/2026-12-30-blockers-rebels-deep-state-30min-9319c49a.m4a",
+    "audio_storage": "github_release",
+    "release_tag": "episode-2026-12-30-blockers-rebels-deep-state-30min-9319c49a",
+    "release_asset": "2026-12-30-blockers-rebels-deep-state-30min-9319c49a.m4a",
+    "release_id": 503504657,
+    "file_size": 13533230,
+    "duration_seconds": 1852.241,
+    "published_at": "2026-12-30T14:11:09.867505+08:00",
+    "cover_url": "https://879825362.github.io/caigua-book-podcast/cover.jpg",
+    "subtitle_srt_path": "subtitles/2026-12-30-blockers-rebels-deep-state-30min-9319c49a.srt",
+    "subtitle_vtt_path": "subtitles/2026-12-30-blockers-rebels-deep-state-30min-9319c49a.vtt"
   }
 ]
