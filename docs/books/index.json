@@ -1,5 +1,20 @@
 [
   {
+    "slug": "blockers-rebels-deep-state",
+    "title": "Blockers: Rebels in the Deep State",
+    "title_zh": null,
+    "author": "Michael Lewis",
+    "description_zh": "以六名联邦公务员的经历追踪 DOGE 对美国政府的冲击：有人守住纳税人数据，有人维护公共规则、研究野火与疾病，却在效率话语中被叫作“阻碍者”。Michael Lewis 把机构专业能力、个人使命与政治速度之间的冲突写成一部调查叙事，追问当经验、程序和公共责任被当成低效遗产时，一个社会将怎样为眼前的快速与沉默支付更长的账单。",
+    "cover_url": "https://879825362.github.io/caigua-book-podcast/books/covers/blockers-rebels-deep-state.jpg",
+    "detail_url": "https://879825362.github.io/caigua-book-podcast/books/blockers-rebels-deep-state.json",
+    "episode_url": "https://github.com/879825362/caigua-book-podcast/releases/download/episode-2026-12-30-blockers-rebels-deep-state-30min-9319c49a/2026-12-30-blockers-rebels-deep-state-30min-9319c49a.m4a",
+    "audio_storage": "github_release",
+    "release_tag": "episode-2026-12-30-blockers-rebels-deep-state-30min-9319c49a",
+    "release_asset": "2026-12-30-blockers-rebels-deep-state-30min-9319c49a.m4a",
+    "episode_slug": "blockers-rebels-deep-state-30min",
+    "published_at": "2026-12-30T14:11:09.867505+08:00"
+  },
+  {
     "slug": "london-falling",
     "title": "London Falling: A Mysterious Death in a Gilded City and a Family's Search for Truth",
     "title_zh": null,
